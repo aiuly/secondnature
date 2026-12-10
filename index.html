@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Nature — documentation</title>
+<meta name="claude:search" content="Documentation website for Second Nature, an interactive light installation in which a laser-cut birch tree grows projected branches where people's words about AI open as flowers and falling leaves. The page shows the final work, a video link, a short process and research section, the quotes and next steps. Dark, photographic layout with serif titles, like an artist's project page.">
+<style>
+/* VOICE: quiet, tender, an artist's project page; the photos speak.
+   IDEA: a night wall where a birch tree is lit: the page is the dark room.
+   PICTURE: the complete tree, full width, under the title.
+   COLOUR and TYPE: room-black, warm paper ink, birch for numbers, sea-green "you" (as in the work). Helvetica Neue throughout, light weights.
+   LAYOUT: one column of bands; process as a numbered timeline with photos. */
+:root{color-scheme:dark;--bg:#0f1110;--ink:#ece6d8;--soft:#b5b3a8;--faint:#7c8079;--line:#262a27;--wood:#d1ae7c;--you:#5fd0ae}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16.5px/1.7 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:auto;border-radius:3px}
+a{color:var(--you);text-underline-offset:3px}
+.w{max-width:1180px;margin:0 auto;padding-inline:max(5vw,18px)}
+.serif{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.you{color:var(--you)}
+.by,nav,.meta,figcaption,.nums span,.st .n,.vid span,footer,.prose p,.st p,.facts{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:300}
+.meta b,figcaption b,.prose b{font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding-block:clamp(40px,7vw,88px) 28px}
+.by{color:var(--faint);font-size:14px;margin:0}
+h1{font:300 clamp(44px,7vw,76px)/1.05 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.02em;margin:.16em 0 .22em}
+.lede{font:300 clamp(18px,2vw,22px)/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;max-width:34em;margin:0;color:#ddd8cb;text-wrap:balance}
+.hero{margin-top:clamp(28px,4vw,48px)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px;font-size:13.5px;color:var(--ink);font-weight:300}
+.meta b{color:var(--faint);font-weight:300;margin-right:6px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:24px;font-size:13.5px;font-weight:300}
+nav a{color:var(--soft);text-decoration:none}
+nav a:hover{color:var(--ink)}
+</style>
+<header class="w">
+  <p class="by">Aileen Yujeong Min · Parsons MFA Design and Technology · Major Studio 1, Fall 2026</p>
+  <h1>Second Nature</h1>
+  <p class="lede">A birch wood tree grows branches of projected light, where people’s words about AI, spoken as if to it, bloom as flowers or fall as dry leaves.</p>
+  <img class="hero" src="images/f02_complete_tree.jpg" alt="The complete tree: projected branches fill the canopy above the wooden tree, small figures stand on the ground line, roots below">
+  <div class="meta">
+    <span><b>Medium</b> birch plywood, projection, iPad, sound</span>
+    <span><b>Tree</b> 23 in</span>
+    <span><b>Code</b> p5.js, Node.js</span>
+    <span><b>Year</b> 2026</span>
+  </div>
+  <nav><a href="#video">Video</a><a href="#about">About</a><a href="#how">The work</a><a href="#process">Process and research</a><a href="#reflection">Reflection</a></nav>
+</header>
+
+<style>
+section{padding-block:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+h2{font:400 clamp(26px,3vw,32px)/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 24px;text-wrap:balance}
+.cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px;align-items:start}
+.prose p{max-width:38em;margin:0 0 1em;color:#ddd8cb}.prose b{color:var(--ink);font-weight:400}
+.facts{list-style:none;padding:0;margin:0;font-size:14.5px;color:var(--soft)}
+.facts li{padding:11px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px}
+.facts b{font-weight:400;color:var(--ink)}
+.vid{position:relative;display:block;color:var(--ink);text-decoration:none}
+.vid span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(15,17,16,.72);border:1px solid rgba(236,230,216,.4);padding:12px 22px;border-radius:2px;font-size:15px;white-space:nowrap}
+.vid:hover span{background:rgba(15,17,16,.9)}
+.cap{font-size:14px;color:var(--soft);margin-top:10px}
+.vlink{margin:0;font-size:19px;font-weight:300}.vlink a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:3px}.vlink a:hover{border-color:var(--ink)}
+@media (max-width:820px){.cols{grid-template-columns:minmax(0,1fr);gap:28px}}
+</style>
+<section id="video" class="w">
+  <h2>Video</h2>
+  <a class="vid" href="https://vimeo.com/1253771822"><img src="images/f08_friend_watching.jpg" alt="A friend watches the tree as a quote opens"><span>▶ Watch on Vimeo (1:26)</span></a>
+  
+</section>
+
+<section id="about" class="w">
+  <div class="prose">
+    <h2>About</h2>
+    <p>Second Nature is an interactive light installation about our everyday relationship with AI. A 23-inch tree, laser-cut from birch plywood, hangs on the wall. A visitor taps one of four phrases on an iPad: <em>i work, i learn, i make, i feel</em>. Projected branches grow out of the wood, and people’s own words about AI open along them: hopes bloom as flowers, concerns fall as dry leaves.</p>
+    <p>In every quote, “AI” or “Claude” becomes “<span class="you">you</span>,” so the words speak to AI the way we actually talk to it, while the “you” could be anyone. Through the tree, a sign of our oldest relationship with nature, the piece reflects on a reliance on AI that has become part of us, and makes this second nature visible again.</p>
+  </div>
+</section>
+
+<style>
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.g1{display:grid;gap:clamp(36px,5vw,64px)}
+.g1 figcaption{font-size:12.5px;margin-top:10px}
+.g2 figure,.tl figure{margin:0}
+figcaption{font-size:14px;color:var(--soft);margin-top:9px;line-height:1.5}
+figcaption b{color:var(--ink);font-weight:400}
+@media (max-width:600px){.g2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="how" class="w">
+  <h2>The work</h2>
+  <div class="g1">
+    <figure><img src="images/f05_ipad_four_phrases.jpg" alt="The iPad showing i work, i learn, i make, i feel" loading="lazy"><figcaption><b>Four phrases.</b> Each tap opens six quotes and grows one part of the canopy.</figcaption></figure>
+    <figure><img src="images/f06_quote_detail.jpg" alt="A quote beside a blossom: you're like a personal diary except you talk back" loading="lazy"><figcaption><b>A hope blooms.</b> “You” is set apart in color.</figcaption></figure>
+    <figure><img src="images/f07_concern_falling_leaf.jpg" alt="A quote about being fired, with a dry leaf falling" loading="lazy"><figcaption><b>A concern falls</b> and rests on the ground.</figcaption></figure>
+    <figure><img src="images/f01_installation_view.jpg" alt="The installation in the room" loading="lazy"><figcaption><b>Installation view.</b> iPad on a plinth, tree on the wall, a dim room with sound.</figcaption></figure>
+  </div>
+</section>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:8px 0 24px}
+.nums div{border-top:1px solid var(--line);padding-top:12px}
+.nums b{display:block;font:300 clamp(38px,5vw,56px)/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--wood)}
+.nums span{font-size:14px;color:var(--soft)}
+.tl{display:grid}
+.st{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:40px;padding-block:32px;border-top:1px solid var(--line)}
+.st .n{font:400 14px "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--wood);margin-bottom:6px}
+.st h3{font:400 24px/1.25 "Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 10px}
+.st p{margin:0 0 .8em;color:#ddd8cb;max-width:32em}
+.ph{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ph.one{grid-template-columns:minmax(0,1fr)}
+.ph.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:820px){.st{grid-template-columns:minmax(0,1fr);gap:18px}}
+@media (max-width:600px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.ph.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="process" class="w">
+  <h2>Process and research</h2>
+  <div class="tl">
+    <div class="st">
+      <div><p class="n">01 · Midterm</p><h3>Typing to a laptop</h3>
+        <p>I proposed a tree sculpture wired to a laptop, with cables as its roots. A visitor typed on the laptop, and light and quotes glowed across the tree. The feedback was to cut the wiring and try projection.</p></div>
+      <div class="ph one"><figure><img src="images/p_midterm_mockup.jpg" alt="AI-generated concept mockup of a wired tree sculpture in a gallery" loading="lazy"><figcaption>Midterm concept. AI-generated mockup, not a built work.</figcaption></figure></div>
+    </div>
+    <div class="st">
+      <div><p class="n">02 · November</p><h3>Distance as the interaction</h3>
+        <p>The closer you came to the projection, the more you relied on it: hope from far away, concern up close. The webcam was unreliable, and distance drew attention away from the words.</p></div>
+      <div class="ph three"><figure><img src="images/p_far.jpg" alt="Far: hopeful quotes" loading="lazy"><figcaption>Far</figcaption></figure><figure><img src="images/p_middle.jpg" alt="Middle: mixed quotes" loading="lazy"><figcaption>Middle</figcaption></figure><figure><img src="images/p_near.jpg" alt="Near: concerns" loading="lazy"><figcaption>Near</figcaption></figure></div>
+    </div>
+    <div class="st">
+      <div><p class="n">03 · November</p><h3>Wood and light, then one tap</h3>
+        <p>Projecting a digital tree onto a wooden one gave projection a second meaning: the digital grows over the natural, the way AI grows into our lives, and we project ourselves onto AI. Pads you held became a single tap on an iPad.</p></div>
+      <div class="ph"><figure><img src="images/p_laser2.jpg" alt="The tree engraving on the laser bed" loading="lazy" style="aspect-ratio:4/3;object-fit:cover"><figcaption>Laser-engraved sapling</figcaption></figure><figure><img src="images/p_playtest2.jpg" alt="Playtest projection over the board" loading="lazy" style="aspect-ratio:4/3;object-fit:cover"><figcaption>Playtest, Nov 30</figcaption></figure></div>
+    </div>
+    <div class="st">
+      <div><p class="n">04 · December</p><h3>One tree</h3>
+        <p>The playtest tree was only seven inches, and the layers of branches, ground, and roots were hard to follow. The tree grew to 23 inches, and the tree alone came to carry the words.</p></div>
+      <div class="ph"><figure><img src="images/p_making.jpg" alt="A tree-shaped birch back held against the wall" loading="lazy"><figcaption>Testing shape</figcaption></figure><figure><img src="images/p_making2.jpg" alt="Projection aligned to the 23 inch cutout" loading="lazy"><figcaption>Aligning light to the 23 in tree</figcaption></figure></div>
+    </div>
+    <div class="st">
+      <div><p class="n">05 · Curating</p><h3>The voices</h3>
+        <p>From a public dataset of about 670 quotes from Anthropic’s study, about 60 percent positive, I chose 100 and balanced them. Every “AI” or “Claude” became “<span class="you">you</span>.”</p></div>
+      <div class="nums" style="grid-template-columns:repeat(2,minmax(0,1fr));margin:0">
+        <div><b>100</b><span>quotes, 25 per phrase</span></div>
+        <div><b>49</b><span>hopes, as flowers</span></div>
+        <div><b>40</b><span>concerns, as falling leaves</span></div>
+        <div><b>11</b><span>mixed, both</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reflection" class="w">
+  <div class="prose">
+    <h2>Reflection and next steps</h2>
+    <p>Following the critique, I identified several directions for developing the work further.</p>
+    <p><b>Audience participation.</b> Right now, one visitor interacts with the work while others watch and read other people’s words. In the next iteration, visitors could speak to AI themselves and have their own words grow anonymously on the tree. Conversations with AI usually take place in private, and bringing them into a shared space could create a different kind of tension. The question would shift from what others feel about AI to what I say to it, and what I would say if others could hear.</p>
+    <p><b>Taking a stance.</b> I made this work with AI, using quotes collected by an AI company from its own users. I am also part of the relationship I am examining, and I want the work to acknowledge this rather than present itself as neutral. My own reliance on AI, along with my hopes and concerns about it, is part of the work.</p>
+    <p><b>Rethinking the metaphor.</b> One point raised during the critique was that a tree usually bears one kind of fruit, yet here very different voices grow on one trunk. Grafting, the practice of joining parts of different plants, may be a more fitting metaphor for what I did. I want to explore how this joining could become visible in the form, through seams and branches that do not quite belong together.</p>
+    <p><b>Beyond the gallery.</b> I also want to explore how the work could exist outside the gallery, in everyday settings or on the devices where conversations with AI actually take place, such as phones and laptops. I am interested in how encountering the work within these familiar contexts might change the experience.</p>
+  </div>
+</section>
+
+<style>
+footer{padding-block:36px 56px;border-top:1px solid var(--line);color:var(--faint);font-size:14px}
+footer p{margin:0 0 6px;max-width:60em}
+</style>
+<footer class="w">
+  <p>Quotes adapted from Anthropic, <a href="https://www.anthropic.com/features/81k-interviews">“What 81,000 people want from AI.”</a></p>
+</footer>
+
+</body>
+</html>
